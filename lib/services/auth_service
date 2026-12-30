@@ -1,0 +1,21 @@
+
+
+class AuthService {
+
+    static const _demoEmail = "test@gmail.com";
+    static const _demoPassword = "12345";
+
+
+    static String? currentEmail;
+
+    Future<String?> signIn(String email, String password) async {
+        if(email == _demoEmail && password == _demoPassword) {
+            currentEmail = email;
+            return email;
+        }
+        return null;
+    }
+    void signOut() {
+        currentEmail = null;
+    }
+}
